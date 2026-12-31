@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" role="img" aria-label="Servers and releases. Most of my time." font-family="'Be Vietnam Pro','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
-<rect width="560" height="240" rx="22" fill="#F4BC3D"/>
-<g fill="#0E3B31" color="#0E3B31" style="--mark:#D2432B"><text x="36" y="72" font-size="42" font-weight="700" letter-spacing="-1">Servers and</text><text x="36" y="118" font-size="42" font-weight="700" letter-spacing="-1">releases</text>
+<rect width="560" height="240" rx="22" fill="#7CFFB2"/>
+<g fill="#080D12" color="#080D12" style="--mark:#5B7CFF"><text x="36" y="72" font-size="42" font-weight="700" letter-spacing="-1">Servers and</text><text x="36" y="118" font-size="42" font-weight="700" letter-spacing="-1">releases</text>
 <text x="36" y="204" font-size="22">Most of my time</text>
 <g transform="translate(372 44) scale(1.26)"><g fill="none" stroke="currentColor" stroke-width="8"><rect x="14" y="14" width="92" height="26" rx="8"/><rect x="14" y="47" width="92" height="26" rx="8"/><rect x="14" y="80" width="92" height="26" rx="8"/><circle cx="84" cy="27" r="5" fill="currentColor" stroke="none"/><circle cx="84" cy="60" r="11" fill="var(--mark)" stroke="none"/><circle cx="84" cy="93" r="5" fill="currentColor" stroke="none"/></g></g></g>
 </svg>

@@ -1,10 +1,10 @@
 <!-- Written by tools/build.mjs from frontend/data. Edit the JSON, then run "node tools/build.mjs". -->
 
-<img src="assets/hero.svg" width="100%" alt="Alongworkez. I build software alone and stay to run it.">
+<img src="assets/hero.svg" width="100%" alt="Orias. Build small. Think in systems.">
 
-# I build software alone and stay to run it.
+# Build small. Think in systems.
 
-I am an independent developer and work under the name Orias. I take a product from the first plan to the server it runs on, and I look after it from there.
+Orias is the name I work under: a studio of one. I plan, build and run focused software, and I care as much about what it costs to keep going as about how it is made.
 
 ## What I work on
 
