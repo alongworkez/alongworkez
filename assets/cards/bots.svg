@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" role="img" aria-label="Bots and automation. Most of my time." font-family="'Be Vietnam Pro','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="560" height="240" rx="22" fill="#F4BC3D"/>
+<g fill="#0E3B31" color="#0E3B31" style="--mark:#D2432B"><text x="36" y="72" font-size="42" font-weight="700" letter-spacing="-1">Bots and</text><text x="36" y="118" font-size="42" font-weight="700" letter-spacing="-1">automation</text>
+<text x="36" y="204" font-size="22">Most of my time</text>
+<g transform="translate(372 44) scale(1.26)"><g fill="none" stroke="currentColor" stroke-width="8"><path d="M24 22H96A12 12 0 0 1 108 34V74A12 12 0 0 1 96 86H58L36 104V86H24A12 12 0 0 1 12 74V34A12 12 0 0 1 24 22Z"/><circle cx="42" cy="54" r="7" fill="currentColor" stroke="none"/><circle cx="78" cy="54" r="11" fill="var(--mark)" stroke="none"/></g></g></g>
+</svg>
