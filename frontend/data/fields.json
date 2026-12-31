@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tools",
+    "name": "Developer tools",
+    "level": "most",
+    "text": "Editor extensions and command line tools, mostly for working safely with AI agents.",
+    "tools": ["TypeScript", "Rust", "VS Code API"]
+  },
+  {
+    "id": "bots",
+    "name": "Bots and automation",
+    "level": "most",
+    "text": "Programs that sit where people already talk and take the repetitive work off their hands.",
+    "tools": ["Discord.js", "BullMQ", "Redis", "Python", "Bash"]
+  },
+  {
+    "id": "servers",
+    "name": "Servers and releases",
+    "level": "most",
+    "text": "I host what I build: releases, backups, certificates, and a way back when something goes wrong.",
+    "tools": ["Linux", "Nginx", "PM2", "Docker", "GitHub Actions", "Cloudflare"]
+  },
+  {
+    "id": "web",
+    "name": "Web applications",
+    "level": "often",
+    "text": "Dashboards and internal systems with roles, history and live updates, from the database to the last button.",
+    "tools": ["TypeScript", "React", "Next.js", "Node.js", "Rust", "C#", "PostgreSQL"]
+  },
+  {
+    "id": "data",
+    "name": "AI and data",
+    "level": "often",
+    "text": "Collecting text, searching it by meaning, summarising it, and training small models against a simple baseline.",
+    "tools": ["Python", "PyTorch", "scikit-learn", "pgvector"]
+  },
+  {
+    "id": "apps",
+    "name": "Mobile and desktop",
+    "level": "sometimes",
+    "text": "Apps for a phone or a counter, when a browser tab is the wrong place for the job.",
+    "tools": ["Flutter", "C#", "SQLite"]
+  }
+]
