@@ -1,0 +1,47 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['frontend/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: alongworkez
+          path: alongworkez
+      - uses: actions/checkout@v7
+        with:
+          ref: orias
+          path: orias
+      - name: Check that the written files match the data
+        run: |
+          node alongworkez/tools/build.mjs --check
+          node orias/tools/build.mjs --check
+      - name: Put both editions in one site
+        run: |
+          mkdir site
+          cp -r alongworkez/frontend/. site/
+          cp -r orias/frontend site/orias
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5
