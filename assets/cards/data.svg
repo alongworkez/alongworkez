@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" role="img" aria-label="AI and data. Often." font-family="'Be Vietnam Pro','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="560" height="240" rx="22" fill="#0E3B31"/>
+<g fill="#F6F8F3" color="#F6F8F3" style="--mark:#D2432B"><text x="36" y="72" font-size="42" font-weight="700" letter-spacing="-1">AI and data</text>
+<text x="36" y="204" font-size="22">Often</text>
+<g transform="translate(372 44) scale(1.26)"><g fill="none" stroke="currentColor" stroke-width="8"><path d="M14 98C44 92 66 70 106 58"/><circle cx="24" cy="76" r="7" fill="currentColor" stroke="none"/><circle cx="44" cy="98" r="7" fill="currentColor" stroke="none"/><circle cx="56" cy="66" r="7" fill="currentColor" stroke="none"/><circle cx="80" cy="82" r="7" fill="currentColor" stroke="none"/><circle cx="94" cy="42" r="7" fill="currentColor" stroke="none"/><circle cx="40" cy="32" r="13" fill="var(--mark)" stroke="none"/></g></g></g>
+</svg>

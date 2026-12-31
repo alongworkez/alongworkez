@@ -1,0 +1,49 @@
+{
+  "name": "Alongworkez",
+  "title": "I build software alone and stay to run it.",
+  "lead": "I am an independent developer and work under the name Orias. I take a product from the first plan to the server it runs on, and I look after it from there.",
+  "likes": [
+    { "word": "Tools that people run things with", "text": "Someone opens it every day, sees what is going on, and acts on it." },
+    { "word": "Screens that keep up", "text": "When something changes, everyone looking at it should know without a reload." },
+    { "word": "Additions to programs people already use", "text": "A good extension beats asking anyone to move somewhere new." },
+    { "word": "Things the owner can shape", "text": "Settings, roles and custom commands, so the tool fits them and not the other way round." }
+  ],
+  "loop": [
+    { "word": "plan", "text": "Cut the work into phases and write down what done means." },
+    { "word": "build", "text": "Get a whole version working early, even a rough one." },
+    { "word": "run", "text": "Release it myself and watch how it behaves." },
+    { "word": "rework", "text": "Measure, then rebuild what the first version got wrong." }
+  ],
+  "strengths": [
+    { "word": "Clear structure", "text": "I split systems into modules with firm borders, and let scripts guard those borders." },
+    { "word": "Small servers", "text": "I design for little memory and a small bill, and measure before I optimise." },
+    { "word": "Changing systems that are in use", "text": "I have moved running software to a new language and a new database, one step at a time." },
+    { "word": "Interfaces in more than one language", "text": "I build for translation from early on, usually Vietnamese and English first." }
+  ],
+  "habits": [
+    { "word": "Solve it more than once", "text": "With a framework and without, on two databases, against a baseline. Then I write up what changed." },
+    { "word": "Script the chore", "text": "If I have to repeat something across many projects, it becomes a script." },
+    { "word": "Give AI agents rules", "text": "I use them a lot. They work from written instructions, and I review what they change." }
+  ],
+  "principles": [
+    "Show a number only when something measures it.",
+    "Explain why, not what.",
+    "Split a system when running it proves the need, not before."
+  ],
+  "links": [
+    { "label": "orias.app", "url": "https://orias.app" },
+    { "label": "GitHub", "url": "https://github.com/Orias-Nexus" }
+  ],
+  "theme": {
+    "scheme": "light",
+    "hero": "#F4BC3D",
+    "heroInk": "#0E3B31",
+    "ground": "#F6F8F3",
+    "ink": "#12302A",
+    "quiet": "#4D665F",
+    "line": "#C9D5CD",
+    "panel": "#0E3B31",
+    "panelInk": "#F6F8F3",
+    "mark": "#D2432B"
+  }
+}

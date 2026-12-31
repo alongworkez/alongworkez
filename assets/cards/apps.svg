@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" role="img" aria-label="Mobile and desktop. When the idea needs it." font-family="'Be Vietnam Pro','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="560" height="240" rx="22" fill="#F4BC3D"/>
+<g fill="#0E3B31" color="#0E3B31" style="--mark:#D2432B"><text x="36" y="72" font-size="42" font-weight="700" letter-spacing="-1">Mobile and</text><text x="36" y="118" font-size="42" font-weight="700" letter-spacing="-1">desktop</text>
+<text x="36" y="204" font-size="22">When the idea needs it</text>
+<g transform="translate(372 44) scale(1.26)"><g fill="none" stroke="currentColor" stroke-width="8"><path d="M58 84H20A8 8 0 0 1 12 76V28A8 8 0 0 1 20 20H92A8 8 0 0 1 100 28V36M36 102H58"/><rect x="70" y="48" width="38" height="58" rx="9"/><circle cx="89" cy="77" r="10" fill="var(--mark)" stroke="none"/></g></g></g>
+</svg>

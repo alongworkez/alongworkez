@@ -1,0 +1,14 @@
+{
+  "skip": "Skip to content",
+  "fields": "What I work on",
+  "likes": "What I like to make",
+  "loop": "How I work",
+  "strengths": "What I am good at",
+  "habits": "Habits",
+  "principles": "What I hold to",
+  "contact": "Find me",
+  "pause": "Stop the clock",
+  "play": "Let the day run",
+  "level": { "most": "Most of my time", "often": "Often", "sometimes": "When the idea needs it" },
+  "source": "This page and the website are built from the same JSON files."
+}

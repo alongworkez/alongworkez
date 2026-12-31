@@ -1,0 +1,14 @@
+/* Written by tools/build.mjs from data/profile.json. */
+
+:root {
+  color-scheme: light;
+  --hero: #F4BC3D;
+  --hero-ink: #0E3B31;
+  --ground: #F6F8F3;
+  --ink: #12302A;
+  --quiet: #4D665F;
+  --line: #C9D5CD;
+  --panel: #0E3B31;
+  --panel-ink: #F6F8F3;
+  --mark: #D2432B;
+}
